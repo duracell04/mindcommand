@@ -10,9 +10,9 @@
 | Cross-project relationship | connections/ |
 | Reusable blank form | templates/ |
 | Historical development | history/ |
-| Original handout, diagram or document | artifacts/ |
+| Source document transcription (LaTeX, Word or PDF → Markdown), or original HTML | artifacts/ |
 
-For a new research note, copy [the template](templates/research-note.md). For an original upload, add its filename, origin, date, rights/provenance, status and a short description to [the artifact register](artifacts/README.md). A file's presence is not evidence that its claims are correct.
+For a new research note, copy [the template](templates/research-note.md). For an artifact import, follow [the transcription rules and artifact register](artifacts/README.md). Transcribe LaTeX, Word and PDF into complete Markdown files; HTML may remain HTML. Record the source filename, origin, date, rights/provenance, status and a short description. A summary does not count as a transcription. A file's presence is not evidence that its claims are correct.
 
 Use a pull request for substantive changes so the reasoning and difference remain reviewable. Small corrections can follow the owner's normal workflow. Public visibility is already the intended repository setting.
 
