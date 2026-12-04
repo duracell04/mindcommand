@@ -20,6 +20,7 @@ This public repository is the knowledge base for its concepts, research, design 
 | [Related projects](connections/related-projects.md) | Conceptual connections to public projects |
 | [Knowledge map](maps/README.md) | Human-readable map and machine-readable graph |
 | [Development history](history/development.md) | Public synthesis of the five founding conversations |
+| [Historical documents](artifacts/README.md) | Complete Markdown transcriptions, original HTML and remaining import gaps |
 | [Roadmap](ROADMAP.md) | Current knowledge gaps and next research steps |
 
 ## Use the method
@@ -34,7 +35,7 @@ MindCommand supplies a repeatable human execution and learning routine. Dynamic 
 
 ## Contribute or add material
 
-Use [CONTRIBUTING.md](CONTRIBUTING.md) to place new ideas, research and uploads. Add a source and distinguish a finding from an interpretation or a design hypothesis. Original historical files still awaiting import are listed in [artifacts/README.md](artifacts/README.md).
+Use [CONTRIBUTING.md](CONTRIBUTING.md) to place new ideas, research and uploads. Add a source and distinguish a finding from an interpretation or a design hypothesis. The [artifact register](artifacts/README.md) records seven recovered source artifacts, their complete transcriptions/original HTML, and one unavailable Word version. This is not yet a complete preservation of all five chats.
 
 This is a public knowledge repository. Examples are generic; personal coaching records and operational project data belong elsewhere.
 

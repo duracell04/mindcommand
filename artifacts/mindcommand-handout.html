@@ -1,0 +1,738 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>MindCommand — Brief. Act. Debrief.</title>
+
+  <meta name="description" content="MindCommand: a stoic, military-inspired system for self-leadership. Brief. Act. Debrief.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=EB+Garamond:ital,wght@1,500;1,600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root{
+
+      --c-obsidian:#0B0D0F;
+
+      --c-gunmetal:#1F2328;
+
+      --c-slate:#4A525A;
+
+      --c-fog:#E6E8EB;
+
+      --c-bone:#F5F2EA;
+
+      --c-sand:#D6C29E;
+
+      --c-green:#2F7D32;
+
+      --c-red:#C62828;
+
+      --c-blue:#2F6FEB;
+
+      --r-card:12px;
+
+      --space:8px;
+
+      --font-sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+
+      --font-serif:"EB Garamond",Georgia,serif;
+
+      --font-mono:"IBM Plex Mono",SFMono-Regular,Consolas,"Liberation Mono",monospace;
+
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body{
+
+      margin:0;
+
+      background:var(--c-bone);
+
+      color:var(--c-obsidian);
+
+      font-family:var(--font-sans);
+
+      line-height:1.5;
+
+      font-size:16px;
+
+      -webkit-font-smoothing:antialiased;
+
+      -moz-osx-font-smoothing:grayscale;
+
+    }
+
+    .hero{
+
+      background:var(--c-obsidian);
+
+      color:var(--c-bone);
+
+      padding: calc(var(--space)*12) calc(4*var(--space)) calc(10*var(--space));
+
+      position:relative;
+
+      overflow:hidden;
+
+    }
+
+    .container{
+
+      max-width:1024px;
+
+      margin:0 auto;
+
+      padding: 0 calc(3*var(--space));
+
+    }
+
+    .row{ display:flex; flex-wrap:wrap; gap: calc(3*var(--space)); }
+
+    .col{ flex:1 1 320px; }
+
+    .brand-lockup{
+
+      display:flex; align-items:center; gap:calc(2*var(--space));
+
+    }
+
+    .symbol{
+
+      width:64px; height:64px; color:var(--c-sand);
+
+      flex:none;
+
+    }
+
+    .wordmark{
+
+      font-weight:700; letter-spacing:0.12em; font-size:28px;
+
+    }
+
+    .tagline{ margin-top: calc(2*var(--space)); font-size:20px; color: var(--c-fog); }
+
+    .latin{
+
+      font-family:var(--font-serif); font-style:italic; font-weight:600;
+
+      color:var(--c-sand); font-size:28px; margin-top: calc(4*var(--space));
+
+    }
+
+    .cta-row{ margin-top: calc(5*var(--space)); display:flex; gap:calc(2*var(--space)); flex-wrap:wrap; }
+
+    .btn{
+
+      appearance:none; border:1px solid var(--c-sand); color:var(--c-bone);
+
+      background: transparent; padding:12px 16px; border-radius:12px;
+
+      font-weight:600; letter-spacing:0.04em; text-decoration:none;
+
+    }
+
+    .btn:hover{ background: rgba(214,194,158,0.12); }
+
+    .section{
+
+      padding: calc(8*var(--space)) 0;
+
+      border-top:1px solid var(--c-fog);
+
+    }
+
+    h2{ font-size:28px; margin: 0 0 calc(3*var(--space)); }
+
+    h3{ font-size:20px; margin: calc(3*var(--space)) 0 calc(1*var(--space)); }
+
+    p{ margin: 0 0 calc(2*var(--space)); color:var(--c-gunmetal); }
+
+    .card{
+
+      background:white; border:1px solid var(--c-fog); border-radius:var(--r-card);
+
+      padding: calc(3*var(--space));
+
+      box-shadow: 0 1px 0 rgba(0,0,0,0.02);
+
+    }
+
+    .pill{ display:inline-block; padding:4px 10px; border-radius:999px; border:1px solid var(--c-slate); color:var(--c-slate); font-size:12px; letter-spacing:0.06em; }
+
+    .list-clean{ list-style:none; padding:0; margin:0; }
+
+    .list-clean li{ padding-left: 0; margin: 0 0 calc(1.25*var(--space)); }
+
+    .kv{ display:grid; grid-template-columns: 160px 1fr; gap: calc(1*var(--space)); margin: 0 0 calc(1*var(--space)); }
+
+    .kv b{ color: var(--c-obsidian); }
+
+    .obagf{
+
+      display:grid; gap: calc(2*var(--space));
+
+      grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+
+    }
+
+    .template{
+
+      font-family: var(--font-mono);
+
+      background: #fff; border:1px solid var(--c-fog); border-radius: var(--r-card);
+
+      padding: calc(3*var(--space)); white-space: pre-wrap;
+
+    }
+
+    .quote-belt{
+
+      display:flex; gap: calc(2*var(--space)); overflow:auto; padding-bottom: calc(1*var(--space));
+
+    }
+
+    .quote-tile{
+
+      min-width: 240px; flex: 0 0 auto;
+
+      background: var(--c-obsidian); color: var(--c-sand);
+
+      border-radius: var(--r-card);
+
+      padding: calc(4*var(--space));
+
+      font-family: var(--font-serif); font-style: italic; font-size: 20px;
+
+      display:flex; align-items:flex-end; justify-content:space-between; gap: calc(2*var(--space));
+
+    }
+
+    .quote-tile small{ color: #fff; opacity:0.6; font-family: var(--font-sans); font-style: normal; }
+
+    .muted{ color: var(--c-slate); }
+
+    .grid-2{ display:grid; gap: calc(3*var(--space)); grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); }
+
+    details{ border:1px solid var(--c-fog); border-radius: var(--r-card); background:white; padding: calc(2*var(--space)) calc(3*var(--space)); }
+
+    summary{ font-weight:600; cursor:pointer; }
+
+    footer{ padding: calc(8*var(--space)) 0; border-top:1px solid var(--c-fog); color: var(--c-slate); }
+
+    code, .mono{ font-family: var(--font-mono); }
+
+    @media (max-width:640px){
+
+      .kv{ grid-template-columns: 1fr; }
+
+      .wordmark{ font-size:22px; }
+
+      .latin{ font-size:22px; }
+
+    }
+
+    @media print {
+
+      body{ background:white; color:black; }
+
+      .hero{ background:white; color:black; border-bottom:1px solid #ccc; }
+
+      .symbol{ color:black; }
+
+      .btn{ display:none; }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header class="hero">
+
+    <div class="container">
+
+      <div class="brand-lockup">
+
+        <!-- Chevron-only symbol (no dot) -->
+
+        <svg class="symbol" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MindCommand chevron symbol">
+
+          <desc>Upward chevron; round caps/joins; chevron-only mark.</desc>
+
+          <path d="M64 152 L128 96 L192 152" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+
+        </svg>
+
+        <div class="wordmark">MINDCOMMAND</div>
+
+      </div>
+
+      <div class="tagline">Command Yourself · Brief. Act. Debrief.</div>
+
+      <div class="latin">Imperāre sibi maximum imperium est.</div>
+
+      <div class="cta-row">
+
+        <a class="btn" href="#" aria-label="Follow MindCommand on Instagram">Instagram</a>
+
+        <a class="btn" href="#" aria-label="Follow MindCommand on Facebook">Facebook</a>
+
+        <a class="btn" href="#templates" aria-label="Jump to templates">Templates</a>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+
+  <main>
+
+    <section class="section">
+
+      <div class="container row">
+
+        <div class="col">
+
+          <h2>What is MindCommand?</h2>
+
+          <p><b>MindCommand</b> is a simple operating system for disciplined civilians: write a short <i>brief</i>, execute focused <i>action blocks</i>, and run a short <i>debrief</i>—every day.</p>
+
+          <p>It adapts a Swiss-style orders format (OBAGF) and merges it with practical psychology so you can act with military clarity—and learn with scientific rigor.</p>
+
+          <div class="kv"><b>Loop</b> <span>Brief → Act → Debrief → Refine</span></div>
+
+          <div class="kv"><b>Cadence</b> <span>Sunday weekly brief + nightly 2-line AAR</span></div>
+
+          <div class="kv"><b>Promise</b> <span>Less talk. More done. Steadier growth.</span></div>
+
+        </div>
+
+        <div class="col">
+
+          <h2>Why it works (science)</h2>
+
+          <div class="card">
+
+            <ul class="list-clean">
+
+              <li>🎯 <b>Clear goals</b> focus effort (goal-setting theory).</li>
+
+              <li>🧠 <b>If-then plans</b> automate starts (implementation intentions).</li>
+
+              <li>🔁 <b>After-Action Reviews</b> accelerate learning (structured reflection).</li>
+
+              <li>🪨 <b>Habit repetition</b> carves capacity (tiny, daily, consistent).</li>
+
+            </ul>
+
+            <p class="muted mono">Translate: define intent → pre-commit the first move → ship → learn.</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="section" id="framework">
+
+      <div class="container">
+
+        <h2>The Framework</h2>
+
+        <p class="muted">A civilianized take on Swiss OBAGF. Five parts. One page. No fluff.</p>
+
+        <div class="obagf">
+
+          <div class="card">
+
+            <span class="pill">O — Orientation</span>
+
+            <p>Context, constraints, and who/what matters. Keep to 2–3 bullets.</p>
+
+          </div>
+
+          <div class="card">
+
+            <span class="pill">B — Beurteilung (Assessment)</span>
+
+            <p>Key conclusions and the main risk/chance driving your plan.</p>
+
+          </div>
+
+          <div class="card">
+
+            <span class="pill">A — Absicht (Intent)</span>
+
+            <p>One sentence: “I intend to <b>[goal]</b> to <b>[purpose]</b> because <b>[why]</b>.”</p>
+
+          </div>
+
+          <div class="card">
+
+            <span class="pill">G — Gesamtdispositiv</span>
+
+            <p>Tasks ≤5, time blocks, and simple PACE fallback (A/B/C/E).</p>
+
+          </div>
+
+          <div class="card">
+
+            <span class="pill">F — Führungsanweisungen</span>
+
+            <p>Rhythm, signals, check-ins. Tools, reminders, accountability.</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="section" id="templates">
+
+      <div class="container">
+
+        <h2>Sunday Brief & Nightly Debrief (templates)</h2>
+
+        <div class="grid-2">
+
+          <div class="template" aria-label="Sunday Brief template">
+
+O — Orientation
+
+• Week window: Sun → Sun
+
+• Fixed events: _________
+
+• Constraints: __________
+
+
+
+B — Assessment
+
+• Main opportunity: _____
+
+• Main risk: ____________
+
+
+
+A — Intent
+
+I intend to ______________________
+
+to _____________________________
+
+because ________________________.
+
+
+
+G — Plan
+
+• Tasks (≤5):
+
+  1) _______________________
+
+  2) _______________________
+
+  3) _______________________
+
+• Blocks:
+
+  ☐ Deep Work 90' x ___
+
+  ☐ Training ___ x ___
+
+  ☐ Admin ___ x ___
+
+• PACE: A / B / C / E
+
+
+
+F — Control
+
+• Daily h-hour: 07:30
+
+• Midday check: 12:30
+
+• Night AAR: 20:30
+
+• Tools: Calendar, Notes
+
+          </div>
+
+
+
+          <div class="template" aria-label="Nightly Debrief template">
+
+AAR — After-Action Review (2–4 minutes)
+
+1) Task/Intent?  ____________________
+
+2) What happened?  ________________
+
+3) Why?  __________________________
+
+4) Lessons:  Sustain ▢  Improve ▢
+
+
+
+Carry-forward rules
+
+• If blocked twice → redesign task.
+
+• If skipped twice → shrink the scope.
+
+• If effortless → raise the bar.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="section">
+
+      <div class="container">
+
+        <h2>Seven-Day Onboarding</h2>
+
+        <div class="grid-2">
+
+          <div class="card">
+
+            <h3>Days 1–3 · Get moving</h3>
+
+            <ul>
+
+              <li>Write your first <b>Sunday Brief</b>.</li>
+
+              <li>Run two 25-min action blocks per day.</li>
+
+              <li>Do a <b>2-line AAR</b> before bed.</li>
+
+            </ul>
+
+          </div>
+
+          <div class="card">
+
+            <h3>Days 4–7 · Stabilize</h3>
+
+            <ul>
+
+              <li>Lock an <b>h-hour</b> start each morning.</li>
+
+              <li>Add one <b>PACE</b> fallback for a key task.</li>
+
+              <li>Tag 1 Sustain + 1 Improve each night.</li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="section">
+
+      <div class="container">
+
+        <h2>Quote Belt</h2>
+
+        <div class="quote-belt" aria-label="Latin maxims scroller">
+
+          <div class="quote-tile"><span>Imperāre sibi maximum imperium est.</span> <small>Command yourself.</small></div>
+
+          <div class="quote-tile"><span>Amat victōria cūram.</span> <small>Victory loves preparation.</small></div>
+
+          <div class="quote-tile"><span>Age quod agis.</span> <small>Do what you are doing.</small></div>
+
+          <div class="quote-tile"><span>Gutta cavat lapidem.</span> <small>The drop carves the stone.</small></div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="section">
+
+      <div class="container row">
+
+        <div class="col">
+
+          <h2>For Individuals</h2>
+
+          <p>Use the weekly brief to decide, a daily h-hour to begin, and a two-line AAR to learn. The aim is steadiness, not heroics.</p>
+
+          <ul class="list-clean">
+
+            <li>One screen per phase: Brief / Act / Debrief.</li>
+
+            <li>Push only at leadership triggers (start, midday, night).</li>
+
+            <li>Calm visuals. Fewer choices. Better execution.</li>
+
+          </ul>
+
+        </div>
+
+        <div class="col">
+
+          <h2>For Teams (optional)</h2>
+
+          <p>Bottom-up discipline: teammates run the same loop; leaders only see opt-in trends—streaks, risks, and “lessons learned.”</p>
+
+          <ul class="list-clean">
+
+            <li>No blame reviews. Sustain/Improve focus.</li>
+
+            <li>Share Intent lines; keep details private.</li>
+
+            <li>One “AAR” slot in the weekly stand-up.</li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="section">
+
+      <div class="container">
+
+        <h2>FAQ</h2>
+
+        <div class="grid-2">
+
+          <details>
+
+            <summary>Isn't this too military for civilians?</summary>
+
+            <p>We keep the structure; we drop the tone. You’ll write one sentence of intent and a short plan—then move. It’s quiet rigor, not barked orders.</p>
+
+          </details>
+
+          <details>
+
+            <summary>What if I miss a day?</summary>
+
+            <p>Debrief it. Shrink the scope. Restart tomorrow at h-hour. Consistency beats intensity.</p>
+
+          </details>
+
+          <details>
+
+            <summary>How long does a brief take?</summary>
+
+            <p>10–15 minutes on Sunday. Nightly debriefs take 2–4 minutes. The point is to spend more time doing than planning.</p>
+
+          </details>
+
+          <details>
+
+            <summary>Where do I start?</summary>
+
+            <p>Write your first Intent. Pick the first action block. Set your h-hour for tomorrow. Done.</p>
+
+          </details>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <footer>
+
+    <div class="container">
+
+      <div class="row">
+
+        <div class="col">
+
+          <div class="brand-lockup" aria-label="MindCommand logo small">
+
+            <svg class="symbol" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MindCommand chevron symbol">
+
+              <path d="M64 152 L128 96 L192 152" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+
+            </svg>
+
+            <div class="wordmark">MINDCOMMAND</div>
+
+          </div>
+
+          <p class="muted">Brief. Act. Debrief. • © <span class="mono">2025</span></p>
+
+        </div>
+
+        <div class="col">
+
+          <p class="muted">Social MVP</p>
+
+          <ul class="list-clean">
+
+            <li><a href="#" style="color:var(--c-gunmetal); text-decoration:underline;">Instagram</a></li>
+
+            <li><a href="#" style="color:var(--c-gunmetal); text-decoration:underline;">Facebook</a></li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
+

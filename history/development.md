@@ -31,7 +31,9 @@ The personal assessment underlying CHAT-02 is not published here. Its generalize
 
 ## What has and has not been migrated
 
-The repository contains newly written, public-safe Markdown syntheses, reusable templates, a structured bibliography and a knowledge map. Original PDF, DOCX, LaTeX and HTML outputs are listed in [the artifact register](../artifacts/README.md) for later import; their original binaries are not included.
+The repository contains newly written, public-safe Markdown syntheses, reusable templates, a structured bibliography and a knowledge map. On 2026-12-04, seven of the eight registered historical source artifacts were preserved through four complete Markdown transcriptions and two original HTML files. The Word and PDF vision/scope versions share one transcription after content comparison. The source register distinguishes downloaded files from recovery through complete original generation content; original Word/PDF binaries and LaTeX layout source are not substituted for Markdown.
+
+The separate `Dynamic_Impact_Navigator_Onepager_v1.docx` remains inaccessible. A complete five-chat coverage audit also remains open. See [the artifact register](../artifacts/README.md) for provenance, verification and exact limits; the repository must not yet be described as preserving every detail of all five chats.
 
 Historical assistant suggestions, role-play critiques and speculative market claims are not treated as owner decisions or independent research results. Where terminology conflicted, the conflict is recorded in [design/decisions.md](../design/decisions.md).
 

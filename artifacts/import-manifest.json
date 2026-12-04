@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "import_date": "2026-12-04",
+  "rights": "Original project material prepared in owner conversations; publication requested by owner; no reuse licence selected",
+  "scope": "Historical documents only; not a complete five-chat transcript or coverage audit",
+  "artifacts": [
+    {
+      "source": "MindCommand MVP handout v1.1 (LaTeX filename unspecified)",
+      "origin": "Goal Setting & Execution Framework",
+      "source_date": "2025-05-15",
+      "destination": "mindcommand-handout-v1.1.md",
+      "recovery": "complete original LaTeX source",
+      "original_text_sha256": "0dd9650ce437d655ddbb7b7a7193843827715e7fe102d920519ba6c2cc154165",
+      "verification": {
+        "sections": 8,
+        "subsections": 5
+      },
+      "status": "transcribed",
+      "destination_sha256": "b1f9a01778300fd73114ec1cdba024c42afb09dc6f36b808cfc83b4f5bac887e",
+      "redactions": []
+    },
+    {
+      "source": "MindCommand_Handout.pdf",
+      "origin": "MindCommand",
+      "source_date": null,
+      "destination": "MindCommand_Handout.md",
+      "recovery": "complete original ReportLab content; PDF binary unavailable",
+      "original_generation_text_sha256": "63d1f8232b71ccc5bf725856fe016c0e4b085bd1a61ec9e845d13d21e582187a",
+      "verification": {
+        "data_rows": 20,
+        "title_quote_and_column_labels": true,
+        "pdf_visual_layout_verified": false
+      },
+      "status": "transcribed",
+      "destination_sha256": "abae5221434aa311a3dd0625a195a7c01b595056e63e600e1295ad2ac614e6f7",
+      "redactions": []
+    },
+    {
+      "source": "mindcommand-handout.html",
+      "origin": "MindCommand",
+      "source_date": null,
+      "destination": "mindcommand-handout.html",
+      "recovery": "complete original HTML literal; saved unchanged",
+      "verification": {
+        "literal_bytes_identical": true
+      },
+      "status": "original_html_preserved",
+      "destination_sha256": "069e0f487aaacb0eecc82a7dc29fd80a1a4639f661fdf62b146ea5d05dd5ed1d",
+      "redactions": []
+    },
+    {
+      "source": "Dynamic_Impact_Navigator_Onepager.docx",
+      "origin": "AI roadmap task integration",
+      "source_date": null,
+      "source_period": "March 2026",
+      "destination": "Dynamic_Impact_Navigator_Onepager.md",
+      "recovery": "downloaded original DOCX",
+      "original_file_sha256": "f4756e711737be92d9aa3115780398600660e2abb4229e24fcf63e5608f8db77",
+      "verification": {
+        "sections": 9,
+        "generation_source_compared": true,
+        "preview_compared": true,
+        "nonempty_paragraphs": 19
+      },
+      "status": "transcribed",
+      "destination_sha256": "3e595d0bf58e16c015b3fea02f96553dc553c2142f9060e09fe03d56c11cde77",
+      "redactions": []
+    },
+    {
+      "source": "Dynamic_Impact_Navigator_Onepager_v1.docx",
+      "origin": "MindCommand",
+      "source_date": null,
+      "upload_date": "2026-03-18",
+      "destination": null,
+      "status": "pending",
+      "reason": "Original upload and referenced previews unavailable; equivalence to unversioned DOCX not established"
+    },
+    {
+      "source": "DIN_x_MindCommand_OnePager.html",
+      "origin": "MindCommand",
+      "source_date": "2026-03-18",
+      "destination": "DIN_x_MindCommand_OnePager.html",
+      "recovery": "complete final HTML literal from successful generation; interrupted draft excluded",
+      "verification": {
+        "literal_bytes_identical": true
+      },
+      "status": "original_html_preserved",
+      "destination_sha256": "d6d46c1baf15e972baac401a7f55c04b62c2fc60340aecfde13e9106dbb4cc3f",
+      "redactions": []
+    },
+    {
+      "source": "DIN_x_MindCommand_Vision_and_Scope_Document.docx",
+      "origin": "MindCommand Self-Regulation Model",
+      "source_date": "2026-03-18",
+      "source_version": "1.0",
+      "destination": "DIN_x_MindCommand_Vision_and_Scope_Document.md",
+      "recovery": "downloaded original DOCX",
+      "original_file_sha256": "55f7fca200c4edf82f9b57ac163f77b4832903abaeb3bca4dbdacae85b43c729",
+      "verification": {
+        "nonempty_paragraphs": 291,
+        "data_tables": 12,
+        "layout_tables": 9,
+        "embedded_cover_images": 1,
+        "numbered_sections": 8,
+        "appendices": 2,
+        "references": 8
+      },
+      "status": "transcribed",
+      "destination_sha256": "321622669be41e811370788e2c502555f28510b02c70d61e634a03543991b410",
+      "redactions": []
+    },
+    {
+      "source": "DIN_x_MindCommand_Vision_and_Scope_Document.pdf",
+      "origin": "MindCommand Self-Regulation Model",
+      "source_date": "2026-03-18",
+      "source_version": "1.0",
+      "destination": "DIN_x_MindCommand_Vision_and_Scope_Document.md",
+      "recovery": "downloaded original PDF independently extracted with PDFKit",
+      "original_file_sha256": "de22eaf3552ad8c93e9f97c93fc9309963aadb2ce2308e4b3cc4dff4a2beeba4",
+      "verification": {
+        "pdf_pages": 11,
+        "docx_paragraphs_matched": 291,
+        "comparison": "Unicode NFKC and whitespace normalization; wording, punctuation and numbers retained",
+        "remaining_pdf_content": "bullet glyphs, image marker, repeated Not now/Reason for exclusion and Metric family/Proposed signal table headers; running headers and page numbers excluded",
+        "additional_substantive_text": false
+      },
+      "status": "transcribed",
+      "destination_sha256": "321622669be41e811370788e2c502555f28510b02c70d61e634a03543991b410",
+      "redactions": []
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/din-mindcommand-chevron.png",
+      "origin": "word/media/image1.png in vision/scope DOCX",
+      "sha256": "613b22b31a38e3912a850b782ccd1c74bb1a727855d14187765590c495a4e520",
+      "description": "Unmodified cover chevron; no text"
+    }
+  ]
+}
