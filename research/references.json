@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-03",
+  "review_note": "Eight imported references and one explicitly added source; review scope is recorded per entry.",
+  "references": [
+    {
+      "id": "SRC-ANTHONY-1965",
+      "authors": [
+        "Anthony, R. N."
+      ],
+      "year": 1965,
+      "title": "Planning and Control Systems: A Framework for Analysis",
+      "publication": "Harvard University, Graduate School of Business Administration",
+      "origin": "founding bibliography",
+      "review_status": "imported_unverified",
+      "proposed_role": "Planning and control as a conceptual lens for distinguishing strategic and operational work",
+      "limitations": "Bibliographic details and relevant passages require independent review."
+    },
+    {
+      "id": "SRC-GOLLWITZER-1999",
+      "authors": [
+        "Gollwitzer, P. M."
+      ],
+      "year": 1999,
+      "title": "Implementation intentions: Strong effects of simple plans",
+      "publication": "American Psychologist",
+      "volume": "54",
+      "issue": "7",
+      "pages": "493–503",
+      "doi": "10.1037/0003-066X.54.7.493",
+      "url": "https://socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf",
+      "origin": "founding bibliography",
+      "review_status": "metadata_and_selected_passages_checked",
+      "checked_on": "2026-12-03",
+      "proposed_role": "Start cues linking anticipated situations to goal-directed responses",
+      "limitations": "Component-level literature; no evaluation of MindCommand."
+    },
+    {
+      "id": "SRC-GOLLWITZER-1997",
+      "authors": [
+        "Gollwitzer, P. M.",
+        "Brandstätter, V."
+      ],
+      "year": 1997,
+      "title": "Implementation intentions and effective goal pursuit",
+      "publication": "Journal of Personality and Social Psychology",
+      "volume": "73",
+      "issue": "1",
+      "pages": "186–199",
+      "doi": "10.1037/0022-3514.73.1.186",
+      "url": "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/gollwitzer_brandstatter_1997_-_implementation_intentions_effective_goal_pursuit.pdf",
+      "origin": "founding bibliography",
+      "review_status": "metadata_and_selected_passages_checked",
+      "checked_on": "2026-12-03",
+      "proposed_role": "Distinguishing goal intention from action-initiation planning",
+      "limitations": "Transfer from studied tasks to the proposed target audience remains untested."
+    },
+    {
+      "id": "SRC-LOCKE-2002",
+      "authors": [
+        "Locke, E. A.",
+        "Latham, G. P."
+      ],
+      "year": 2002,
+      "title": "Building a practically useful theory of goal setting and task motivation: A 35-year odyssey",
+      "publication": "American Psychologist",
+      "volume": "57",
+      "issue": "9",
+      "pages": "705–717",
+      "doi": "10.1037/0003-066X.57.9.705",
+      "url": "https://www.wku.edu/cebs/doctorate/documents/readings/locke_latham_2002_building_useful_theory.pdf",
+      "origin": "founding bibliography",
+      "review_status": "metadata_and_abstract_checked",
+      "checked_on": "2026-12-03",
+      "proposed_role": "Explicit goals, feedback, moderators and limitations",
+      "limitations": "Full-text appraisal pending; the browser retrieval did not extract the PDF text."
+    },
+    {
+      "id": "SRC-MINTZBERG-1985",
+      "authors": [
+        "Mintzberg, H.",
+        "Waters, J. A."
+      ],
+      "year": 1985,
+      "title": "Of strategies, deliberate and emergent",
+      "publication": "Strategic Management Journal",
+      "volume": "6",
+      "issue": "3",
+      "pages": "257–272",
+      "origin": "founding bibliography",
+      "review_status": "imported_unverified",
+      "proposed_role": "Adaptive strategy as a conceptual lens for DIN",
+      "limitations": "Source review and applicability analysis pending; not evidence of software efficacy."
+    },
+    {
+      "id": "SRC-TEECE-1997",
+      "authors": [
+        "Teece, D. J.",
+        "Pisano, G.",
+        "Shuen, A."
+      ],
+      "year": 1997,
+      "title": "Dynamic capabilities and strategic management",
+      "publication": "Strategic Management Journal",
+      "volume": "18",
+      "issue": "7",
+      "pages": "509–533",
+      "origin": "founding bibliography",
+      "review_status": "imported_unverified",
+      "proposed_role": "Organizational adaptation as a possible conceptual lens",
+      "limitations": "Organizational theory does not directly establish individual productivity benefits."
+    },
+    {
+      "id": "SRC-WEICK-1995",
+      "authors": [
+        "Weick, K. E."
+      ],
+      "year": 1995,
+      "title": "Sensemaking in Organizations",
+      "publication": "Sage",
+      "origin": "founding bibliography",
+      "review_status": "imported_unverified",
+      "proposed_role": "Interpretation of changing context",
+      "limitations": "Relevant passages and precise mapping to DIN require review."
+    },
+    {
+      "id": "SRC-WIENER-1948",
+      "authors": [
+        "Wiener, N."
+      ],
+      "year": 1948,
+      "edition_note": "The founding discussion also referred to the 1961 edition; edition to specify before page citations.",
+      "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "origin": "founding bibliography",
+      "review_status": "imported_unverified",
+      "proposed_role": "Feedback and control as a conceptual analogy",
+      "limitations": "A feedback analogy is not empirical validation of the proposed method."
+    },
+    {
+      "id": "SRC-TANNENBAUM-2013",
+      "authors": [
+        "Tannenbaum, S. I.",
+        "Cerasoli, C. P."
+      ],
+      "year": 2013,
+      "title": "Do team and individual debriefs enhance performance? A meta-analysis",
+      "publication": "Human Factors",
+      "volume": "55",
+      "issue": "1",
+      "pages": "231–245",
+      "doi": "10.1177/0018720812448394",
+      "url": "https://journals.sagepub.com/doi/10.1177/0018720812448394",
+      "origin": "added during repository initialization to specify a debriefing evidence source",
+      "review_status": "publisher_metadata_and_abstract_checked",
+      "checked_on": "2026-12-03",
+      "proposed_role": "Structured review as a candidate learning mechanism",
+      "limitations": "Full text not critically appraised; no direct validation of a two-minute solo MindCommand review."
+    }
+  ]
+}
+

@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-03",
+  "description": "Public knowledge index. Edges are conceptual unless explicitly described otherwise; no software integration or efficacy is established.",
+  "relation_types": [
+    "operationalizes",
+    "complements",
+    "informs",
+    "combines",
+    "tests",
+    "constrains",
+    "frames",
+    "documents",
+    "potential_connection",
+    "candidate_foundation"
+  ],
+  "nodes": [
+    {
+      "id": "MC-CONCEPT",
+      "type": "concept",
+      "label": "MindCommand concept",
+      "path": "knowledge/concept.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-METHOD",
+      "type": "method",
+      "label": "Brief, act, debrief, refine",
+      "path": "knowledge/method.md",
+      "status": "draft"
+    },
+    {
+      "id": "DIN-CONCEPT",
+      "type": "concept",
+      "label": "Dynamic Impact Navigator",
+      "path": "knowledge/dynamic-impact-navigator.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-EVIDENCE",
+      "type": "research",
+      "label": "Evidence and limitations",
+      "path": "research/evidence.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-EVALUATION",
+      "type": "research",
+      "label": "Evaluation proposals",
+      "path": "research/questions.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-DECISIONS",
+      "type": "decision_record",
+      "label": "Design decisions",
+      "path": "design/decisions.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-PRODUCT",
+      "type": "product",
+      "label": "Proposed product scope",
+      "path": "design/product-scope.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-BRAND",
+      "type": "design",
+      "label": "Brand and distribution",
+      "path": "design/brand-and-distribution.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-CONNECTIONS",
+      "type": "synthesis",
+      "label": "Related projects",
+      "path": "connections/related-projects.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-HISTORY",
+      "type": "history",
+      "label": "Development history",
+      "path": "history/development.md",
+      "status": "historical"
+    },
+    {
+      "id": "MC-BRIEF-TEMPLATE",
+      "type": "template",
+      "label": "Weekly brief",
+      "path": "templates/weekly-brief.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-REVIEW-TEMPLATE",
+      "type": "template",
+      "label": "Daily review",
+      "path": "templates/daily-review.md",
+      "status": "draft"
+    },
+    {
+      "id": "MC-RESEARCH-TEMPLATE",
+      "type": "template",
+      "label": "Research note",
+      "path": "templates/research-note.md",
+      "status": "draft"
+    },
+    {
+      "id": "SRC-ANTHONY-1965",
+      "type": "reference",
+      "label": "Planning and Control Systems: A Framework for Analysis",
+      "path": "research/references.json",
+      "status": "imported_unverified"
+    },
+    {
+      "id": "SRC-GOLLWITZER-1999",
+      "type": "reference",
+      "label": "Implementation intentions: Strong effects of simple plans",
+      "path": "research/references.json",
+      "status": "metadata_and_selected_passages_checked"
+    },
+    {
+      "id": "SRC-GOLLWITZER-1997",
+      "type": "reference",
+      "label": "Implementation intentions and effective goal pursuit",
+      "path": "research/references.json",
+      "status": "metadata_and_selected_passages_checked"
+    },
+    {
+      "id": "SRC-LOCKE-2002",
+      "type": "reference",
+      "label": "Building a practically useful theory of goal setting and task motivation: A 35-year odyssey",
+      "path": "research/references.json",
+      "status": "metadata_and_abstract_checked"
+    },
+    {
+      "id": "SRC-MINTZBERG-1985",
+      "type": "reference",
+      "label": "Of strategies, deliberate and emergent",
+      "path": "research/references.json",
+      "status": "imported_unverified"
+    },
+    {
+      "id": "SRC-TEECE-1997",
+      "type": "reference",
+      "label": "Dynamic capabilities and strategic management",
+      "path": "research/references.json",
+      "status": "imported_unverified"
+    },
+    {
+      "id": "SRC-WEICK-1995",
+      "type": "reference",
+      "label": "Sensemaking in Organizations",
+      "path": "research/references.json",
+      "status": "imported_unverified"
+    },
+    {
+      "id": "SRC-WIENER-1948",
+      "type": "reference",
+      "label": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "path": "research/references.json",
+      "status": "imported_unverified"
+    },
+    {
+      "id": "SRC-TANNENBAUM-2013",
+      "type": "reference",
+      "label": "Do team and individual debriefs enhance performance? A meta-analysis",
+      "path": "research/references.json",
+      "status": "publisher_metadata_and_abstract_checked"
+    },
+    {
+      "id": "EXT-GONI",
+      "type": "external_project",
+      "label": "GONI canonical blueprint",
+      "url": "https://github.com/duracell04/goni",
+      "status": "external"
+    },
+    {
+      "id": "EXT-GONI-COGNITIVE",
+      "type": "external_project",
+      "label": "GONI Cognitive OS experiment",
+      "url": "https://github.com/duracell04/goni-cognitive-os",
+      "status": "external"
+    },
+    {
+      "id": "EXT-GONI-DOCS",
+      "type": "external_project",
+      "label": "GONI Docs Hub",
+      "url": "https://github.com/duracell04/goni-docs-hub",
+      "status": "external"
+    }
+  ],
+  "edges": [
+    {
+      "from": "MC-METHOD",
+      "relation": "operationalizes",
+      "to": "MC-CONCEPT",
+      "status": "documented_design",
+      "rationale": "The brief/action/review routine expresses the self-leadership concept."
+    },
+    {
+      "from": "MC-METHOD",
+      "relation": "complements",
+      "to": "DIN-CONCEPT",
+      "status": "proposed",
+      "rationale": "Recurring execution observations could inform adaptive planning."
+    },
+    {
+      "from": "DIN-CONCEPT",
+      "relation": "informs",
+      "to": "MC-METHOD",
+      "status": "proposed",
+      "rationale": "Accepted strategic revisions could inform a subsequent brief."
+    },
+    {
+      "from": "MC-PRODUCT",
+      "relation": "combines",
+      "to": "MC-METHOD",
+      "status": "proposed",
+      "rationale": "The product draft includes the human routine."
+    },
+    {
+      "from": "MC-PRODUCT",
+      "relation": "combines",
+      "to": "DIN-CONCEPT",
+      "status": "proposed",
+      "rationale": "The product draft includes adaptive strategic planning."
+    },
+    {
+      "from": "MC-EVALUATION",
+      "relation": "tests",
+      "to": "MC-METHOD",
+      "status": "proposed",
+      "rationale": "Feasibility and comparison questions address the unvalidated method."
+    },
+    {
+      "from": "MC-EVALUATION",
+      "relation": "tests",
+      "to": "MC-PRODUCT",
+      "status": "proposed",
+      "rationale": "Further comparisons would evaluate incremental AI value."
+    },
+    {
+      "from": "MC-DECISIONS",
+      "relation": "constrains",
+      "to": "MC-PRODUCT",
+      "status": "documented_design",
+      "rationale": "Decisions and open questions bound product claims."
+    },
+    {
+      "from": "MC-BRAND",
+      "relation": "frames",
+      "to": "MC-CONCEPT",
+      "status": "historical",
+      "rationale": "Branding supplies a possible presentation, not efficacy evidence."
+    },
+    {
+      "from": "MC-HISTORY",
+      "relation": "documents",
+      "to": "MC-CONCEPT",
+      "status": "historical",
+      "rationale": "The public synthesis traces the founding discussions."
+    },
+    {
+      "from": "MC-BRIEF-TEMPLATE",
+      "relation": "operationalizes",
+      "to": "MC-METHOD",
+      "status": "documented_design",
+      "rationale": "Blank practical brief."
+    },
+    {
+      "from": "MC-REVIEW-TEMPLATE",
+      "relation": "operationalizes",
+      "to": "MC-METHOD",
+      "status": "documented_design",
+      "rationale": "Blank practical review."
+    },
+    {
+      "from": "MC-RESEARCH-TEMPLATE",
+      "relation": "operationalizes",
+      "to": "MC-EVIDENCE",
+      "status": "documented_design",
+      "rationale": "Template distinguishes findings, interpretations and limitations."
+    },
+    {
+      "from": "MC-CONNECTIONS",
+      "relation": "documents",
+      "to": "EXT-GONI",
+      "status": "documented_mapping",
+      "rationale": "Connection is conceptual; external canon remains separate."
+    },
+    {
+      "from": "EXT-GONI",
+      "relation": "potential_connection",
+      "to": "DIN-CONCEPT",
+      "status": "proposed",
+      "rationale": "A delegation blueprint could support bounded planning assistance."
+    },
+    {
+      "from": "EXT-GONI-COGNITIVE",
+      "relation": "potential_connection",
+      "to": "DIN-CONCEPT",
+      "status": "proposed",
+      "rationale": "Contextual observations could supply review inputs."
+    },
+    {
+      "from": "EXT-GONI-DOCS",
+      "relation": "potential_connection",
+      "to": "MC-CONCEPT",
+      "status": "proposed",
+      "rationale": "Pinned public editions are a possible future publication pattern."
+    },
+    {
+      "from": "SRC-ANTHONY-1965",
+      "relation": "candidate_foundation",
+      "to": "MC-EVIDENCE",
+      "status": "pending_review",
+      "rationale": "Planning and control as a conceptual lens for distinguishing strategic and operational work"
+    },
+    {
+      "from": "SRC-GOLLWITZER-1999",
+      "relation": "informs",
+      "to": "MC-EVIDENCE",
+      "status": "literature_interpretation",
+      "rationale": "Start cues linking anticipated situations to goal-directed responses"
+    },
+    {
+      "from": "SRC-GOLLWITZER-1997",
+      "relation": "informs",
+      "to": "MC-EVIDENCE",
+      "status": "literature_interpretation",
+      "rationale": "Distinguishing goal intention from action-initiation planning"
+    },
+    {
+      "from": "SRC-LOCKE-2002",
+      "relation": "informs",
+      "to": "MC-EVIDENCE",
+      "status": "literature_interpretation",
+      "rationale": "Explicit goals, feedback, moderators and limitations"
+    },
+    {
+      "from": "SRC-MINTZBERG-1985",
+      "relation": "candidate_foundation",
+      "to": "MC-EVIDENCE",
+      "status": "pending_review",
+      "rationale": "Adaptive strategy as a conceptual lens for DIN"
+    },
+    {
+      "from": "SRC-TEECE-1997",
+      "relation": "candidate_foundation",
+      "to": "MC-EVIDENCE",
+      "status": "pending_review",
+      "rationale": "Organizational adaptation as a possible conceptual lens"
+    },
+    {
+      "from": "SRC-WEICK-1995",
+      "relation": "candidate_foundation",
+      "to": "MC-EVIDENCE",
+      "status": "pending_review",
+      "rationale": "Interpretation of changing context"
+    },
+    {
+      "from": "SRC-WIENER-1948",
+      "relation": "candidate_foundation",
+      "to": "MC-EVIDENCE",
+      "status": "pending_review",
+      "rationale": "Feedback and control as a conceptual analogy"
+    },
+    {
+      "from": "SRC-TANNENBAUM-2013",
+      "relation": "informs",
+      "to": "MC-EVIDENCE",
+      "status": "literature_interpretation",
+      "rationale": "Structured review as a candidate learning mechanism"
+    }
+  ]
+}
+
