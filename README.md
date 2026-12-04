@@ -35,7 +35,7 @@ MindCommand supplies a repeatable human execution and learning routine. Dynamic 
 
 ## Contribute or add material
 
-Use [CONTRIBUTING.md](CONTRIBUTING.md) to place new ideas, research and uploads. Add a source and distinguish a finding from an interpretation or a design hypothesis. The [artifact register](artifacts/README.md) records seven recovered source artifacts, their complete transcriptions/original HTML, and one unavailable Word version. This is not yet a complete preservation of all five chats.
+Use [CONTRIBUTING.md](CONTRIBUTING.md) to place new ideas, research and uploads. Add a source and distinguish a finding from an interpretation or a design hypothesis. The [artifact register](artifacts/README.md) records seven source artifacts preserved through complete transcriptions/original HTML, plus the surviving chat content and context of the unavailable versioned Word file. This is not yet a complete preservation of all five chats.
 
 This is a public knowledge repository. Examples are generic; personal coaching records and operational project data belong elsewhere.
 

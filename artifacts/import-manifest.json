@@ -71,9 +71,25 @@
       "origin": "MindCommand",
       "source_date": null,
       "upload_date": "2026-03-18",
-      "destination": null,
-      "status": "pending",
-      "reason": "Original upload and referenced previews unavailable; equivalence to unversioned DOCX not established"
+      "destination": "Dynamic_Impact_Navigator_Onepager_v1.chat-recovery.md",
+      "status": "chat_content_and_context_recovered",
+      "recovery": "Complete attachment-citing assistant response and immediate design context retrieved directly from the original MindCommand chat at the owner’s request after loss of the file",
+      "recovery_date": "2026-12-04",
+      "source_response_text_sha256": "edac283e809b40e928a8da835a32fbf2ebd4a0ad899329da82715bda249c7f51",
+      "destination_sha256": "7ab1119470a150892078b8766fd8d1f1de4302066bf414e33dc93046b47bf5ff",
+      "verification": {
+        "attachment_citation_placements": 6,
+        "source_text_segments_compared_in_order": 103,
+        "complete_surviving_response_preserved": true,
+        "immediate_continuation_checked": true,
+        "exact_docx_transcription": false,
+        "equivalence_to_unversioned_docx": "not established; conceptual overlap documented"
+      },
+      "limitations": [
+        "Original Word wording, formatting and metadata unavailable",
+        "Version-specific content not discussed in the surviving exchange cannot be reconstructed"
+      ],
+      "redactions": []
     },
     {
       "source": "DIN_x_MindCommand_OnePager.html",

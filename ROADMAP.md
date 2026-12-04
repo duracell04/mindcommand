@@ -13,7 +13,7 @@ Updated: 2026-12-04
 ## Next work
 
 - [x] Preserve seven registered historical source artifacts as complete Markdown transcriptions or original HTML, with provenance and Word/PDF comparison.
-- [ ] Recover and transcribe the separately uploaded `Dynamic_Impact_Navigator_Onepager_v1.docx`; do not assume it duplicates the unversioned file.
+- [x] Recover the available content and context of the lost `Dynamic_Impact_Navigator_Onepager_v1.docx` from its original chat, retaining the complete cited response and documenting the remaining uncertainty about exact Word wording.
 - [ ] Audit coverage of all five founding chats, including remaining historical material, before claiming complete preservation or archiving on that basis.
 - [ ] Verify and annotate the imported management/strategy bibliography.
 - [ ] Verify military terminology against an identified official source or retain a purely civilian description.
