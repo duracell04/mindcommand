@@ -1,5 +1,5 @@
 # Knowledge and research roadmap
-Updated: 2026-12-03
+Updated: 2026-12-04
 
 ## Completed in the initial edition
 
@@ -12,7 +12,9 @@ Updated: 2026-12-03
 
 ## Next work
 
-- [ ] Import the original artifacts listed in artifacts/README.md after content review.
+- [x] Preserve seven registered historical source artifacts as complete Markdown transcriptions or original HTML, with provenance and Word/PDF comparison.
+- [ ] Recover and transcribe the separately uploaded `Dynamic_Impact_Navigator_Onepager_v1.docx`; do not assume it duplicates the unversioned file.
+- [ ] Audit coverage of all five founding chats, including remaining historical material, before claiming complete preservation or archiving on that basis.
 - [ ] Verify and annotate the imported management/strategy bibliography.
 - [ ] Verify military terminology against an identified official source or retain a purely civilian description.
 - [ ] Select primary sources for self-leadership, self-efficacy, autonomy and habit formation.

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DIN × MindCommand — Conceptual System & App Design One-Pager</title>
+  <meta name="description" content="Dynamic Impact Navigator × MindCommand: a combined conceptual system and app design one-pager.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=EB+Garamond:ital,wght@1,500;1,600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --obsidian:#0B0D0F; --gunmetal:#1F2328; --slate:#4A525A; --fog:#E6E8EB; --bone:#F5F2EA; --sand:#D6C29E;
+      --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+      --serif:"EB Garamond",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+      --r:14px; --max:1160px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:var(--sans);background:var(--bone);color:var(--obsidian);line-height:1.5;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    .hero{background:var(--obsidian);color:var(--bone);padding:72px 24px 56px;border-bottom:1px solid rgba(255,255,255,.08)}
+    .wrap{max-width:var(--max);margin:0 auto}
+    .brand{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+    .symbol{width:58px;height:58px;color:var(--sand);flex:none}
+    .wordmark{font-weight:800;letter-spacing:.14em;font-size:28px}
+    .subword{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c8cdd3}
+    h1{margin:0 0 14px;font-size:52px;line-height:1.02;letter-spacing:-.03em;max-width:900px}
+    .latin{font-family:var(--serif);font-style:italic;color:var(--sand);font-size:30px;margin:0 0 14px}
+    .lead{max-width:920px;font-size:19px;color:#dde1e6;margin:0}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:end}
+    .hero-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px}
+    .mono{font-family:var(--mono)}
+    .hero-mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    .hero-mini .k{color:#b8bec6;font-size:12px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:4px}
+    .hero-mini .v{font-weight:600;color:#fff;font-size:14px}
+    .section{padding:42px 24px;border-top:1px solid var(--fog)}
+    h2{margin:0 0 16px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
+    h3{margin:0 0 10px;font-size:20px;line-height:1.2}
+    p{margin:0 0 14px;color:var(--gunmetal)}
+    .muted{color:var(--slate)} .small{font-size:13px}
+    .grid-2,.grid-3,.grid-4,.split-band{display:grid;gap:18px}
+    .grid-2,.split-band{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .card{background:#fff;border:1px solid var(--fog);border-radius:var(--r);padding:20px;min-height:100%}
+    .dark-card{background:var(--gunmetal);color:#fff;border-color:transparent}
+    .pill{display:inline-block;border:1px solid var(--fog);border-radius:999px;padding:5px 10px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--slate);margin-bottom:10px;background:#fff}
+    .pill-dark{display:inline-block;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 10px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#d7dce2;margin-bottom:10px;background:rgba(255,255,255,.03)}
+    ul.clean{margin:0;padding-left:18px} ul.clean li{margin:0 0 10px;color:var(--gunmetal)} .dark-card ul.clean li{color:#e8ebef}
+    .compare{display:grid;grid-template-columns:180px 1fr;gap:14px;margin:0 0 12px;align-items:start}
+    .compare .l{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);font-weight:700;padding-top:2px}
+    .app-shell{background:linear-gradient(180deg,#111418 0%,#1B2026 100%);border-radius:24px;border:1px solid rgba(255,255,255,.1);padding:18px;color:#fff}
+    .screen{background:#fff;color:var(--obsidian);border-radius:18px;padding:16px;margin-bottom:14px}
+    .screen-title{display:flex;justify-content:space-between;align-items:center;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--slate);margin-bottom:12px}
+    .screen h4{margin:0 0 10px;font-size:19px;line-height:1.2}
+    .task{padding:10px 12px;border:1px solid var(--fog);border-radius:12px;margin-bottom:10px;background:#fcfcfd}
+    .task strong{display:block;font-size:14px}.task small{display:block;color:var(--slate);margin-top:4px}
+    .timeline{display:grid;gap:14px;position:relative}.timeline:before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:2px;background:var(--fog)}
+    .titem{position:relative;padding-left:34px}.titem:before{content:"";position:absolute;left:4px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--sand);box-shadow:0 0 0 4px #fff}
+    .quote{font-family:var(--serif);font-style:italic;color:var(--sand);font-size:24px;line-height:1.2}
+    .footer{padding:32px 24px 54px;border-top:1px solid var(--fog);color:var(--slate);font-size:14px}
+    .kpi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px}
+    .kpi .n{font-weight:800;font-size:26px;color:#fff}.kpi .l{font-size:12px;letter-spacing:.10em;text-transform:uppercase;color:#b8bec6}
+    @media (max-width:920px){.hero-grid,.grid-4,.grid-3,.grid-2,.split-band{grid-template-columns:1fr}h1{font-size:38px}.latin{font-size:24px}.compare{grid-template-columns:1fr}}
+    @media print{.hero{background:#fff;color:#000}.hero-card,.app-shell{background:#fff;color:#000;border:1px solid #ddd}.lead{color:#333}.kpi .n,.hero-mini .v{color:#000}.pill-dark{border-color:#ddd;color:#333;background:#fff}.symbol{color:#000}body{background:#fff}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="brand">
+          <svg class="symbol" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MindCommand chevron symbol">
+            <path d="M64 152 L128 96 L192 152" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <div class="wordmark">DIN × MINDCOMMAND</div>
+            <div class="subword">Dynamic Impact Navigator × Personal Command Protocol</div>
+          </div>
+        </div>
+        <h1>A combined conceptual system for adaptive strategy, disciplined execution, and AI-guided self-command.</h1>
+        <div class="latin">Imperāre sibi maximum imperium est.</div>
+        <p class="lead">DIN provides the adaptive map: strategic direction, operational translation, AI coordination, and temporal memory. MindCommand provides the human operating rhythm: weekly brief, daily execution, nightly AAR, and re-brief. Together they form a single system for moving from shifting complexity to clear action.</p>
+      </div>
+      <div class="hero-card">
+        <div class="pill-dark">Core Thesis</div>
+        <div class="quote">DIN thinks across time; MindCommand executes across rhythm.</div>
+        <div class="hero-mini">
+          <div><div class="k">Navigator</div><div class="v">AI-native strategic & operational alignment</div></div>
+          <div><div class="k">Commander</div><div class="v">Self-leadership via Brief → Act → Debrief</div></div>
+          <div><div class="k">Memory</div><div class="v">Path awareness, lessons, trajectory reconstruction</div></div>
+          <div><div class="k">Interface</div><div class="v">One system, three modes: Navigate / Command / Review</div></div>
+        </div>
+        <div class="kpi">
+          <div><div class="n">2</div><div class="l">layers</div></div>
+          <div><div class="n">1</div><div class="l">feedback loop</div></div>
+          <div><div class="n">7d</div><div class="l">command cadence</div></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>The system logic</h2>
+      <div class="split-band">
+        <div class="card">
+          <div class="pill">DIN</div>
+          <h3>Dynamic Impact Navigator</h3>
+          <p>An adaptive strategic-operational intelligence system that integrates long-term direction and short-term execution into a continuously updated framework. It addresses the weakness of static roadmaps and fragmented task systems by synchronising strategy and operations through AI interpretation over time.</p>
+          <ul class="clean">
+            <li><b>Strategic layer:</b> goals, milestones, stakeholders, assumptions, dependencies.</li>
+            <li><b>Operational layer:</b> tasks, communications, deliverables, priorities.</li>
+            <li><b>AI coordination:</b> interprets inputs, evaluates relevance, reconfigures roadmap, adjusts tasks.</li>
+            <li><b>Temporal memory:</b> reconstructs path, preserves context, explains change.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="pill">MindCommand</div>
+          <h3>Personal command protocol</h3>
+          <p>A quiet, repeatable discipline loop that translates strategic relevance into weekly intention and daily action. It adapts a Swiss-style orders logic to civilian execution: one page, one rhythm, one review loop.</p>
+          <ul class="clean">
+            <li><b>Sunday briefing:</b> orientation, assessment, intent, plan, control.</li>
+            <li><b>Daily action:</b> focused execution blocks linked to strategic goals.</li>
+            <li><b>Nightly AAR:</b> what was the task, what happened, why, what changes?</li>
+            <li><b>Weekly re-brief:</b> lessons carried into the next cycle.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Why they belong together</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>DIN without MindCommand</h3>
+          <p>Can become abstract, intellectually elegant, but weak in daily embodiment. It knows what matters, but not whether the human actor can reliably act on it.</p>
+        </div>
+        <div class="card">
+          <h3>MindCommand without DIN</h3>
+          <p>Can become disciplined but local: strong rhythm, weak direction. It improves execution quality without necessarily improving strategic relevance.</p>
+        </div>
+        <div class="card dark-card">
+          <h3>Together</h3>
+          <p>DIN prevents discipline from becoming directionless. MindCommand prevents strategy from remaining theoretical. AI handles adaptation; the user handles command.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Combined architecture</h2>
+      <div class="grid-4">
+        <div class="card">
+          <div class="pill">1</div>
+          <h3>Situation intake</h3>
+          <p>New information enters the system: messages, events, completed actions, constraints, stakeholder changes.</p>
+        </div>
+        <div class="card">
+          <div class="pill">2</div>
+          <h3>AI interpretation</h3>
+          <p>The system evaluates strategic relevance, updates assumptions, re-ranks priorities, and explains why the map changed.</p>
+        </div>
+        <div class="card">
+          <div class="pill">3</div>
+          <h3>Command translation</h3>
+          <p>MindCommand converts those changes into a personal mission, action blocks, and control triggers for the user.</p>
+        </div>
+        <div class="card">
+          <div class="pill">4</div>
+          <h3>Reflective learning</h3>
+          <p>The AAR writes lessons back into memory, updating future briefs, improving judgement, and preserving path awareness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid-2">
+      <div>
+        <h2>Conceptual principle</h2>
+        <div class="compare"><div class="l">Strategic question</div><div><b>DIN asks:</b> What matters now, given the broader trajectory and the latest changes?</div></div>
+        <div class="compare"><div class="l">Operational question</div><div><b>MindCommand asks:</b> How do I command myself to act on that, clearly and consistently?</div></div>
+        <div class="compare"><div class="l">Combined answer</div><div><b>The user receives:</b> a live map, a weekly mission, a daily execution rhythm, and a learning trail.</div></div>
+        <div class="card" style="margin-top:18px">
+          <div class="pill">Academic fit</div>
+          <p><b>DIN</b> aligns with adaptive planning, strategic-operational coupling, and memory-based coordination. <b>MindCommand</b> aligns with goal-setting theory, implementation intentions, structured after-action review, and repeated habit reinforcement.</p>
+          <p class="small muted">Translation: the system is both intellectually coherent and behaviourally executable.</p>
+        </div>
+      </div>
+      <div>
+        <h2>App design modes</h2>
+        <div class="app-shell">
+          <div class="screen">
+            <div class="screen-title"><span>Mode 1</span><span class="mono">NAVIGATE</span></div>
+            <h4>Strategic map</h4>
+            <div class="task"><strong>Goal Cluster: LegalTech Radar</strong><small>Stakeholder changes detected · Strategic relevance: high · Path adjusted</small></div>
+            <div class="task"><strong>Roadmap shift</strong><small>Move outreach sequence before product memo due to new external signal</small></div>
+          </div>
+          <div class="screen">
+            <div class="screen-title"><span>Mode 2</span><span class="mono">COMMAND</span></div>
+            <h4>Sunday Brief</h4>
+            <div class="task"><strong>Intent</strong><small>I intend to convert the updated DIN priorities into 3 decisive outputs this week.</small></div>
+            <div class="task"><strong>Action Blocks</strong><small>Mon 07:30 · Founder memo / Tue 09:00 · outreach / Wed 18:30 · review</small></div>
+          </div>
+          <div class="screen" style="margin-bottom:0">
+            <div class="screen-title"><span>Mode 3</span><span class="mono">REVIEW</span></div>
+            <h4>Nightly AAR</h4>
+            <div class="task"><strong>What moved?</strong><small>2/3 outputs complete. One task blocked by dependency.</small></div>
+            <div class="task"><strong>Sustain / Improve</strong><small>Sustain morning deep work. Improve contingency planning for blocked outreach tasks.</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Weekly user flow</h2>
+      <div class="timeline">
+        <div class="titem"><h3>Sunday — DIN update</h3><p>New inputs are interpreted. The system updates the strategic picture, reprioritises tasks, and surfaces what actually matters this week.</p></div>
+        <div class="titem"><h3>Sunday — MindCommand briefing</h3><p>The user writes the mission in one sentence, translates it into ≤5 tasks, defines blocks, and sets control points.</p></div>
+        <div class="titem"><h3>Monday to Saturday — execution</h3><p>The app surfaces one action block at a time, synced with calendar and linked back to the strategic layer.</p></div>
+        <div class="titem"><h3>Nightly — AAR</h3><p>What was the task? What happened? Why? What should be sustained or improved? Lessons are written back into memory.</p></div>
+        <div class="titem"><h3>Next Sunday — re-brief</h3><p>The system closes the week by turning observed friction, learning, and changed context into a cleaner next mission.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid-3">
+      <div class="card"><div class="pill">Core value</div><h3>Adaptive clarity</h3><p>Unlike static planning systems, DIN × MindCommand is built for moving environments. It does not protect the original roadmap; it protects alignment.</p></div>
+      <div class="card"><div class="pill">Human value</div><h3>Intrinsic command</h3><p>The person becomes their own quiet commander: not through theatrical discipline, but through clear intent, repeated execution, and honest review.</p></div>
+      <div class="card"><div class="pill">Product value</div><h3>One coherent interface</h3><p>Instead of separate strategy docs, task apps, and reflection notes, the system unifies map, mission, and memory in one place.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid-2">
+      <div class="card">
+        <h2 style="margin-bottom:10px">MVP definition</h2>
+        <p><b>Version 1</b> combines:</p>
+        <ul class="clean">
+          <li>Strategic dashboard with AI-generated relevance updates</li>
+          <li>Weekly Brief screen using civilianised OBAGF logic</li>
+          <li>Daily action blocks synced with Google / Apple Calendar</li>
+          <li>2-minute nightly AAR with carry-forward lessons</li>
+          <li>Memory timeline showing how the path evolved</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 style="margin-bottom:10px">Best positioning line</h2>
+        <p class="quote" style="color:var(--obsidian);font-size:28px">The Dynamic Impact Navigator provides the adaptive map; MindCommand provides the disciplined actor who can move through it.</p>
+        <p class="small muted">This is the conceptual center: navigation without drift, discipline without blindness.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><b>DIN × MindCommand</b> — Conceptual System & App Design One-Pager</p>
+      <p class="small">DIN layer based on your uploaded Dynamic Impact Navigator one-pager: adaptive strategic-operational alignment, AI coordination, and temporal memory/path awareness. &#8226; MindCommand layer: personal command protocol built around Brief → Act → Debrief.</p>
+    </div>
+  </footer>
+</body>
+</html>
