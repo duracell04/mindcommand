@@ -11,5 +11,6 @@ MindCommand is a public research and design knowledge repository. Maintain a sma
 - Preserve history and superseded ideas in history/development.md or design/decisions.md.
 - Update maps/knowledge-graph.json when adding or changing a mapped concept or relationship.
 - Keep prose in Markdown and small structured records in JSON. Add executable tooling only for a demonstrated requirement.
+- Transcribe source LaTeX, Word and PDF documents into complete Markdown files in artifacts/; do not substitute summaries. HTML may remain HTML. Follow the transcription and provenance rules in artifacts/README.md.
 - Verify changed JSON, local document links and graph references before publishing. Keep commits focused.
 
